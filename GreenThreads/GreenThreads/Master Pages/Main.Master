@@ -1,0 +1,66 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Main.master.cs" Inherits="GreenThreads.Main" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <link href="../StyleSheets/Nav_Bar.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <link href="Content/bootstrap.min.css" rel="stylesheet" />
+
+    
+</head>
+<body>
+    
+    
+    <form id="form1" runat="server">
+        <div class="container-fluid">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <!-- Logo and Brand -->
+                    <div class="logo"> 
+                        <img src="../Pictures/GreenThreads-Logo.jpeg" alt="Green Threads Logo"/>
+                        <span class="heading fs-2">GreenThreads</span>
+                    </div>
+
+                    <!-- Navigation links -->
+                    <div class="navbar-nav ms-auto"> 
+                        <ul>
+                            <li><a class="nav-link" href="Selling.aspx">SELL</a></li>
+                            <li><a class="nav-link" href="Buy.aspx">BUY</a></li>
+                            <li><a class="nav-link" href="Cart2.aspx">CART</a></li>
+                            <li><a class="nav-link" href="Wallet.aspx">WALLET</a></li>
+                            <li><a class="nav-link" href="Login.aspx">SIGN OUT</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+        <footer class="footer">
+            <div>
+                <p>&copy; 2024 Green Threads. All rights reserved.</p>
+            </div>
+        </footer>
+    </form>
+
+    <!-- Include Bootstrap JavaScript files -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+﻿/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+/* Cards */
+.custom-card {
+    border: none;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none; /* Ensure no underline on hover */
+    color: inherit; /* Keep the text color intact */
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #fff; /* Added a background color to ensure visibility */
+}
+
+    .custom-card .card-img-top {
+        width: 100%;
+        height: auto; /* Maintain aspect ratio */
+        transition: transform 0.3s ease;
+    }
+
+    .custom-card .card-body {
+        padding: 15px;
+    }
+
+    .custom-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
+        .custom-card:hover .card-img-top {
+            transform: scale(1.05);
+        }
+
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+    margin-top: 20px;
+}

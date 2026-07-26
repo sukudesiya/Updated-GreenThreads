@@ -1,0 +1,91 @@
+﻿.form-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+.flex-item {
+    flex: 1 1 45%;
+    min-width: 200px;
+}
+
+
+.form-group.d-flex {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+body {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    background-color: #E6E6E6;
+    padding: 20px;
+    border: 5px solid #81A469;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-label {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+    .form-label.ml-2 {
+        margin-left: 10px;
+    }
+
+.form-control {
+    margin-bottom: 5px;
+}
+
+.textbox-width {
+    width: 100px;
+    max-width: 200px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.button-spacing {
+    margin-right: 10px;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.styled-textbox {
+    height: 100px;
+    width: 200px;
+    padding: 10px;
+    border: 2px;
+    border-radius: 5px;
+    font-size: 12px;
+    background-color: #f8f9fa;
+}
+
+.style-txt {
+    height: 50px;
+    width: 100px;
+    padding: 10px;
+    border: 2px;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #f8f9fa;
+}
+
+.img-thumbnail {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}

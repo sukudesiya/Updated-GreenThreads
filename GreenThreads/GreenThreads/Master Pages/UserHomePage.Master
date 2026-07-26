@@ -1,0 +1,57 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="UserHomePage.Master.cs" Inherits="GreenThreads.Sign_In" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <link href="../StyleSheets/Nav_Bar.css" rel="stylesheet" />
+    <link href="../Content/bootstrap.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+  
+
+
+</head>
+<body style="background-color: #CBC773;">
+
+    <form id="form1" runat="server">
+        <div class="container-fluid">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <!-- Logo and Brand -->
+                    <div class="logo"> 
+                        <img src="../Pictures/GreenThreads-Logo.jpeg" alt="Green Threads Logo"/>
+                        <span class="heading fs-2">GreenThreads</span>
+                    </div>
+
+                    <!-- Navigation links -->
+                    <div class="navbar-nav ms-auto"> 
+                        <ul>
+                            <li><a class="nav-link" href="UserHomePage.aspx">HOME</a></li>
+                            <li><a class="nav-link" href="Features.aspx">FEATURES</a></li>
+                            <li><a class="nav-link" href="AboutUs.aspx">ABOUT US</a></li>
+                            <li><a class="nav-link" href="Login.aspx">LOG IN</a></li>
+                            <li><a class="nav-link" href="Register.aspx">SIGN UP</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2024 Green Threads. All rights reserved.</p>
+            </div>
+        </footer>
+    </form>
+
+    <!-- Include Bootstrap JavaScript files -->
+    <script src="Scripts/bootstrap.js"></script>
+</body>
+</html>

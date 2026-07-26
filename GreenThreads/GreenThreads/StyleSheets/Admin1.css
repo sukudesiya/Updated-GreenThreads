@@ -1,0 +1,119 @@
+﻿/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background-color: #2c3e50;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    color: white;
+}
+
+    .sidebar h2 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .sidebar ul {
+        list-style: none;
+    }
+
+        .sidebar ul li {
+            padding: 15px 0;
+            border-bottom: 1px solid #3e3e3e;
+        }
+
+            .sidebar ul li a {
+                color: white;
+                text-decoration: none;
+                font-size: 18px;
+                transition: padding-left 0.4s ease; /* Smooth transition for padding */
+            }
+
+                .sidebar ul li a:hover {
+                    background-color: #1abc9c;
+                    padding-left: 10px;
+                    transition: 0.4s;
+                }
+
+/* Main Content */
+.wrapper {
+    display: flex;
+}
+
+.main-content {
+    margin-left: 250px;
+    padding: 20px;
+    width: 100%;
+}
+
+.header {
+    background-color: #2980b9;
+    color: white;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+    .header h2 {
+        margin: 0;
+    }
+
+/* Cards */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between; /* Ensures cards are spaced evenly */
+}
+
+.card {
+    flex: 1;
+    min-width: 30%; /* Adjusted to allow only three cards per row */
+    max-width: 30%; /* Limits the card width */
+    height: 250px; /* Set the height for taller cards */
+    padding: 30px; /* Increased padding for larger card content */
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none; /* Remove underline from links */
+    transition: transform 0.3s ease, background-color 0.3s ease, padding-left 0.3s ease; /* Add transition */
+}
+
+    .card h3 {
+        font-size: 48px; /* Increased font size for larger cards */
+        margin-bottom: 15px;
+    }
+
+    .card p {
+        font-size: 24px; /* Increased text size for larger cards */
+    }
+
+    /* Hover effect for the card */
+    .card:hover {
+        transform: translateY(-5px); /* Slight upward movement */
+        background-color: #1abc9c; /* Change background color */
+        padding-left: 10px; /* Move content slightly to the right */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+.username-label {
+    font-size: 24px; /* Match the heading font size */
+    font-weight: bold; /* Make it bold like a heading */
+    color: #333; /* Adjust the color as needed */
+    display: block; /* Ensures the label is on its own line */
+    margin-bottom: 20px; /* Add space below the label */
+    text-align: center; /* Center the label text */
+}
+

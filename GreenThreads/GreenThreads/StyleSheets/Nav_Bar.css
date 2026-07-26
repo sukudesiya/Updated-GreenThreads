@@ -1,0 +1,66 @@
+﻿.navbar {
+    display: flex;
+    background-color: #CBC773;
+    padding: 0 40px;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    width: 100%; /* Ensure the navbar spans the full width */
+    margin: 0; /* Remove any default margin */
+    position: relative; /* Ensure proper positioning within the page */
+    left: 0; /* Align the navbar to the left edge */
+    right: 0; /* Align the navbar to the right edge */
+}
+
+.navbar .logo {
+      display: flex;
+      align-items: center;
+}
+
+.navbar .logo img {
+      height: 60px;
+      width: auto;
+      margin-right: 10px;
+}
+
+.navbar .logo .heading {
+      font-size: 50px;
+      font-weight: bold;
+      color: white;
+}
+
+.navbar ul {
+     display: flex;
+     margin: 0;
+     padding: 0;
+     list-style-type: none;
+}
+
+.navbar ul li {
+     display: inline;
+ }
+
+.navbar ul li a {
+     margin-left: 20px;
+     text-decoration: none;
+     color: white;
+     font-weight: bold;
+}
+
+.navbar ul li a:hover {
+     color: antiquewhite;
+     text-decoration: none;
+}
+
+.footer {
+    background-color: #CBC773;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+    margin-top: auto; /* Pushes the footer to the bottom if content is not enough */
+}
+
+/*.footer .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}*/
