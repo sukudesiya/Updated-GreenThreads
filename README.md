@@ -50,7 +50,59 @@ Designed and developed the application, including the user interface, business l
 
 ## Screenshots
 
-*Screenshots of the application will be added here.*
+### 1. Landing Page
+
+This is the application's landing page, introducing GreenThreads and providing users with an overview of the platform.
+
+![Landing Page](Screenshots/Landing_page.jpg)
+
+---
+
+### 2. Landing Page (Continued)
+
+This section highlights additional information and features available on the landing page.
+
+![Landing Page Continued](Screenshots/Landing_page_conti.jpg)
+
+---
+
+### 3. User Registration
+
+Users can create an account to access the platform's features and browse sustainable fashion products.
+
+![Sign Up Page](Screenshots/SignUp_page.jpg)
+
+---
+
+### 4. Buyer Interface
+
+The buyer interface allows users to browse available sustainable fashion products in a clean and user-friendly layout.
+
+![Buyer Interface](Screenshots/Buyer_interface_page.jpg)
+
+---
+
+### 5. Product Details
+
+Users can view detailed information about a selected product, including descriptions and other relevant details.
+
+![Item Details](Screenshots/item_details.jpg)
+
+---
+
+### 6. Shopping Cart
+
+The shopping cart enables users to review the products they have selected before proceeding to checkout.
+
+![Shopping Cart](Screenshots/Cart_page.jpg)
+
+---
+
+### 7. Admin Dashboard
+
+The administrator dashboard provides management features for maintaining products and overseeing the application's content.
+
+![Admin Dashboard](Screenshots/admin_deshboad.jpg)
 
 ---
 
